@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "881059682297",
+    "project_id": "jihc-aee72",
+    "storage_bucket": "jihc-aee72.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881059682297:android:037572db31e30de2be8f28",
+        "android_client_info": {
+          "package_name": "com.example.jihc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "881059682297-091s3v5v15nqp0bl9vju9u098mmgnc8m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.jihc",
+            "certificate_hash": "65546776fa079b1fe6c148fca7b22757b78e4ef5"
+          }
+        },
+        {
+          "client_id": "881059682297-asil6v2u0fvbht7gonpu5sjn6i3sv306.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvnzzxGpAMb0-76470buB3SANIjOdkLWE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "881059682297-asil6v2u0fvbht7gonpu5sjn6i3sv306.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
